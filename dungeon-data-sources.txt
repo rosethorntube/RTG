@@ -84,3 +84,9 @@ personal in-game tests. Five Ruins records have conflicting published
 values (95189, 95195, 95204, 97289 and 97292). For each, Wowhead's exact-ID
 Quick Facts and two independently published build-tagged records agree that
 it cannot be shared. Players should collect these personally.
+
+Ruins of Lordaeron patrol update
+Current Forever records agree on level 10 for the Riptear step (99156).
+Live observations include Troll, Undead and Windshaper Skyborne turn-ins.
+https://pullwise.gg/forever/quests/99156
+https://efficient.games/wowf/quests/id99156
