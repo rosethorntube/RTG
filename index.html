@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#141918"><title>WoW Levelling Optimiser</title><meta name="description" content="Plan your WoW Forever roster, track Legacy Points, find dungeon pickups and compare professions. Download While You're Here for advice in-game."><link rel="icon" href="wyh-icon.png"><link rel="preload" href="barrens.webp" as="image"><link rel="stylesheet" href="style.css?v=2"><link rel="stylesheet" href="reference.css?v=4"><link rel="stylesheet" href="planner.css?v=8"><link rel="stylesheet" href="wyh.css?v=039"><link rel="stylesheet" href="app-extra.css?v=4"><link rel="stylesheet" href="dungeon-navigation.css?v=1"><link rel="stylesheet" href="dungeon-ui.css?v=5"><link rel="stylesheet" href="bag-route.css?v=2"></head>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#141918"><title>WoW Levelling Optimiser</title><meta name="description" content="Plan your WoW Forever roster, track Legacy Points, find dungeon pickups and compare professions. Download While You're Here for advice in-game."><link rel="icon" href="wyh-icon.png"><link rel="preload" href="barrens.webp" as="image"><link rel="stylesheet" href="style.css?v=2"><link rel="stylesheet" href="reference.css?v=4"><link rel="stylesheet" href="planner.css?v=8"><link rel="stylesheet" href="wyh.css?v=039"><link rel="stylesheet" href="wyh-gallery-039.css?v=scenes"><link rel="stylesheet" href="app-extra.css?v=4"><link rel="stylesheet" href="dungeon-navigation.css?v=1"><link rel="stylesheet" href="dungeon-ui.css?v=5"><link rel="stylesheet" href="bag-route.css?v=2"></head>
 <body><a href="#main" class="skip">Skip to guide</a>
 <header class="global"><div class="wrap brandrow"><a class="brand" href="#setup" aria-label="Rosethorn's WoW Levelling Optimiser home"><img src="wyh-icon.png" width="36" height="36" alt=""><span>ROSETHORN<span class="brand-sub">WOW FOREVER</span></span></a><div class="headlinks"><div id="faction" class="faction-toggle" role="group" aria-label="Faction">
   <button type="button" data-faction="Horde" aria-pressed="true">Horde</button>
@@ -16,7 +16,7 @@
     <div class="wyh-intro">
       <p class="wyh-kicker">A WoW Forever addon by Rosethorn</p>
       <h1 id="wyh-name">While You’re <em>Here</em></h1>
-      <p class="wyh-deck">See which alt has rested XP before you switch characters. While you level, the rose compass lights up for eligible dungeon pickups and useful recipe vendors. Open the Guide to plan your next craft, fishing spot or Legacy Point.</p>
+      <p class="wyh-deck">Pick up dungeon quests and unlearned recipes while you're in the area. Find a fishing spot for your next Cooking skill-up, or open your profession guide to see every craft on the way to your next milestone.</p>
       <div class="wyh-download">
         <a class="cta" href="https://www.curseforge.com/wow/addons/while-youre-here">Download on CurseForge</a>
         <span>No other addons required</span>
@@ -29,80 +29,72 @@
     <h2 id="wyh-features-title">What it can do</h2>
     <p class="wyh-switch-note">When the rose compass lights up, click it to see what you can pick up nearby. Open <strong>Guide</strong> for the current area and planning tools, or right-click the compass and open <strong>Tips</strong> to choose which alerts you want.</p>
     <ul class="wyh-feature-list">
-      <li><strong>See which alt has rested XP</strong><span>Open Alts beside Guide to compare character levels, rested XP and estimated time to cap. Pin and reorder your favourites or move bank alts to the bottom. Offline estimates update while you play.</span></li>
-      <li><strong>Find dungeon prequests and quest givers</strong><span>Get an alert for eligible pickups anywhere in a covered zone. Pin several givers or follow an arrow to one. Before skipping a guide chapter, check its zone for unfinished chains.</span></li>
-      <li><strong>Spot nearby recipes and training books</strong><span>Find nearby unlearned recipes, training books and trainers for your rank. Use Mark on map or Navigate where a location is known.</span></li>
-      <li><strong>Plan professions and earn Legacy Points</strong><span>See your next craft, trainer or book. Materials Needed starts from your current skill, checks your bags and last scanned bank, and flags components to keep. Compare your main and alts when choosing your next Legacy Point.</span></li>
-      <li><strong>Minimise crafting costs</strong><span>Turn on Minimise costs to compare estimated cost per skill-up after resale. Next steps and Materials Needed both update. At the Auction House, Scan AH checks ingredients and saleable crafts for your profession without Auctionator.</span></li>
-      <li><strong>Send spare materials to the right alt</strong><span>At the mailbox, see which alt can use your cloth, ore or leather and how much was in their bank at your last visit.</span></li>
-      <li><strong>Find fishing stops and recipes for your catch</strong><span>See which fish in your bags you can cook, whether the recipe still gives skill-ups and where to learn it.</span></li>
-      <li><strong>Where should I fish?</strong><span>Set a goal in <b>Guide → Fishing</b>. Compare nearby waters and stops on your route for Cooking skill, food for your build or sale value. See when a lure can prevent fish from escaping.</span></li>
-      <li><strong>Compare fishing spots and auction prices</strong><span>See catches per hour and estimated gold per hour. Each catch uses the better of vendor value and auction proceeds after fees.</span></li>
+      <li><strong>Pick up dungeon quests before you leave</strong><span>The rose compass lights up when you're eligible for a quest in the zone. Mark several quest givers on the map or follow the arrow to one.</span></li>
+      <li><strong>Find recipes and training books nearby</strong><span>See which local vendor sells a pattern your character still needs, the skill it requires and whether stock is limited.</span></li>
+      <li><strong>Choose where to fish and what to cook</strong><span>Compare waters for Cooking skill, food for your build or gold. See which recipes use the fish in your bags and how much extra Fishing skill helps prevent escapes.</span></li>
+      <li><strong>Follow your crafting journey</strong><span>Open <strong>Full route</strong> to see the crafts to your next profession milestone. Start the route to track your progress. The shopping list counts what this character has in their bags and bank.</span></li>
+      <li><strong>Compare crafting costs</strong><span>Turn on <strong>Minimise costs</strong> to compare estimated cost per skill-up after resale. WYH can use Auctionator prices or scan relevant items when you open the Auction House and select <strong>Scan AH</strong>.</span></li>
+      <li><strong>Compare rested XP across alts</strong><span>Open <strong>Alts</strong> to see rested XP and estimated time to cap. Pin the characters you play most or hide bank alts from the list.</span></li>
     </ul>
     <p class="wyh-coverage" id="addon-coverage"></p>
   </section>
 
   <section class="wyh-previews" aria-labelledby="wyh-preview-title">
-    <div class="wyh-section-heading"><h2 id="wyh-preview-title">Screenshots</h2><p>In-game capture and illustrated examples</p></div>
+    <div class="wyh-section-heading"><h2 id="wyh-preview-title">Screenshots</h2></div>
+    <p class="wyh-gallery-note">These previews show WYH 0.3.40 in the original locations. Skywatcher Plateau and the Valley of Trials use in-game captures. The other four scenes are illustrated. Select an image to open it at full size.</p>
     <div class="wyh-gallery">
       <figure class="wyh-gallery-featured">
-        <a class="wyh-shot" href="wyh-rested-xp.png" target="_blank" rel="noopener" aria-label="Open the rested XP screenshot at full size in a new tab">
-          <img loading="lazy" decoding="async" src="wyh-rested-xp.png" width="2048" height="1152" alt="The While You're Here Alts panel in the Valley of Trials lists characters with class-coloured names, levels, rested XP percentages and estimated time to cap.">
-          <span aria-hidden="true">Full size ↗</span>
+        <a class="wyh-shot" href="wyh-040-scene-undercity.png" target="_blank" rel="noopener" aria-label="Pick up Going, Going, Guano! in Undercity. Open full-size image in a new tab.">
+          <img loading="lazy" decoding="async" src="wyh-040-scene-undercity.png" width="1848" height="1040" alt="The green canals and archways of Undercity beside the Going, Going, Guano! pickup, with directions to Faranell and a Navigate button.">
         </a>
-        <figcaption><p class="wyh-location">Valley of Trials · Rested XP</p>
-          <h3>Pick your next alt</h3>
-          <p>Compare rested XP and time to cap from whichever character you're playing. Log in to each alt once to start tracking them.</p>
+        <figcaption><p class="wyh-location">Undercity · Razorfen Kraul</p>
+          <h3>Pick up Going, Going, Guano! in Undercity</h3>
+          <p>Before leaving for Razorfen Kraul, use <strong>Navigate</strong> to find Master Apothecary Faranell in the Apothecarium. The alert also tells you what to collect and which quest the hand-in unlocks.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <a class="wyh-shot" href="wyh-040-scene-arathi.png" target="_blank" rel="noopener" aria-label="Pick up two recipes in Hammerfall. Open full-size image in a new tab.">
+          <img loading="lazy" decoding="async" src="wyh-040-scene-arathi.png" width="1872" height="1053" alt="The road into Hammerfall behind two vendor alerts for Azure Silk Cloak from Jun&#x27;ha and Curiously Tasty Omelet from Keena.">
+        </a>
+        <figcaption><p class="wyh-location">Hammerfall · Tailoring and Cooking</p>
+          <h3>Pick up two recipes in Hammerfall</h3>
+          <p>Jun'ha sells the limited-stock Azure Silk Cloak pattern. Keena sells the Curiously Tasty Omelet recipe. The two alerts give you each vendor’s coordinates and the profession skill you need.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <a class="wyh-shot" href="wyh-040-scene-booty-bay.png" target="_blank" rel="noopener" aria-label="Choose your next cast. Open full-size image in a new tab.">
+          <img loading="lazy" decoding="async" src="wyh-040-scene-booty-bay.png" width="1908" height="1116" alt="Booty Bay harbour beside the Fishing guide. The character knows the trout recipe and can buy the Rockscale Cod recipe from Kelsey Yance.">
+        </a>
+        <figcaption><p class="wyh-location">Booty Bay · Fishing and Cooking</p>
+          <h3>Choose your next cast</h3>
+          <p>Fish Lake Nazferiti for trout you can already cook. For the seven Raw Rockscale Cod in your bags, pick up the missing recipe from Kelsey Yance on the docks.</p>
         </figcaption>
       </figure>
       <figure class="wyh-gallery-featured">
-        <a class="wyh-shot" href="wyh-skywatcher-plateau.png" target="_blank" rel="noopener" aria-label="Open the Skywatcher Plateau screenshot at full size in a new tab">
-          <img loading="lazy" decoding="async" src="wyh-skywatcher-plateau.png" width="2048" height="1152" alt="While You’re Here displays the Ancient Gurubashi Idol quest alert and an arrow pointing towards Mazu’kon at Skywatcher Plateau.">
-          <span aria-hidden="true">Full size ↗</span>
+        <a class="wyh-shot" href="wyh-040-scene-full-route.png" target="_blank" rel="noopener" aria-label="See the whole crafting journey. Open full-size image in a new tab.">
+          <img loading="lazy" decoding="async" src="wyh-040-scene-full-route.png" width="1583" height="828" alt="A Tauren working leather in Thunder Bluff beside the full 121–150 route. Heavy Leather is marked Now, and the shopping list shows 83 more Medium Leather needed.">
+        </a>
+        <figcaption><p class="wyh-location">Thunder Bluff · Leatherworking</p>
+          <h3>See the whole crafting journey</h3>
+          <p>At 127/150, Dark Leather Belt is done and Heavy Leather is next. The remaining steps stay visible beside the shopping list for this character’s bags and bank. Open this view with <code>/wyh route</code>.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <a class="wyh-shot" href="wyh-040-scene-skywatcher.png" target="_blank" rel="noopener" aria-label="Follow the arrow to the quest giver. Open full-size image in a new tab.">
+          <img loading="lazy" decoding="async" src="wyh-040-scene-skywatcher.png" width="1854" height="1037" alt="An in-game arrow points to Mazu&#x27;kon. The quest alert shows a pickup requirement of level 30 and Quest level 40 in red.">
         </a>
         <figcaption><p class="wyh-location">Skywatcher Plateau · The Drowned City</p>
           <h3>Follow the arrow to the quest giver</h3>
-          <p>The rose compass alerts you to <em>Ancient Gurubashi Idol</em>. Select Navigate to follow the arrow to Mazu’kon.</p>
-        </figcaption>
-      </figure>
-      <figure class="wyh-gallery-featured">
-        <a class="wyh-shot" href="wyh-thunder-bluff-leatherworking.png" target="_blank" rel="noopener" aria-label="Open the Thunder Bluff Leatherworking example at full size in a new tab">
-          <img loading="lazy" decoding="async" src="wyh-thunder-bluff-leatherworking.png" width="1672" height="941" alt="Illustrated example of a Tauren druid mid-craft in Thunder Bluff. The Leatherworking window shows 121 out of 150, and the While You’re Here Guide recommends making Dark Leather Belt to reach 125.">
-          <span aria-hidden="true">Full size ↗</span>
-        </a>
-        <figcaption><p class="wyh-location">Thunder Bluff · Leatherworking · Illustrated example</p>
-          <h3>See what to craft next</h3>
-          <p>Open <strong>Guide → Professions → Leatherworking</strong> from the rose compass. At 121/150, the Guide recommends Dark Leather Belt to 125 and shows how many crafts your bags can cover.</p>
+          <p>Follow the arrow to Mazu'kon for <em>Ancient Gurubashi Idol</em>. The quest is level 40, shown in red for this level 33 character.</p>
         </figcaption>
       </figure>
       <figure>
-        <a class="wyh-shot" href="wyh-undercity.jpg" target="_blank" rel="noopener" aria-label="Open the Undercity quest alert preview at full size in a new tab">
-          <img loading="lazy" decoding="async" src="wyh-undercity.jpg" width="1280" height="800" alt="The suggestions window in Undercity lists Going, Going, Guano! and offers map and navigation controls.">
-          <span aria-hidden="true">Full size ↗</span>
+        <a class="wyh-shot" href="wyh-040-scene-alts.png" target="_blank" rel="noopener" aria-label="See which alt is rested. Open full-size image in a new tab.">
+          <img loading="lazy" decoding="async" src="wyh-040-scene-alts.png" width="1872" height="1053" alt="The Valley of Trials behind the Alts panel, listing Rosethorn Unholyman, Rosethorn Droomoo, Rosethorn Toomon, Rosethorn Alakazman, Rosethorn Unforgotten and Rosethorn Mooman.">
         </a>
-        <figcaption><p class="wyh-location">Undercity · Razorfen Kraul</p>
-          <h3>Pick up the quest before leaving town</h3>
-          <p>In the Trade Quarter? An eligible pickup can still send you across Undercity to Faranell for <em>Going, Going, Guano!</em></p>
-        </figcaption>
-      </figure>
-      <figure>
-        <a class="wyh-shot" href="wyh-arathi.jpg" target="_blank" rel="noopener" aria-label="Open the Arathi Highlands vendor recipe preview at full size in a new tab">
-          <img loading="lazy" decoding="async" src="wyh-arathi.jpg" width="1280" height="800" alt="A tailor entering Arathi Highlands gets a suggestion to buy the Azure Silk Cloak pattern from Jun’ha in Hammerfall.">
-          <span aria-hidden="true">Full size ↗</span>
-        </a>
-        <figcaption><p class="wyh-location">Arathi Highlands · Profession vendors</p>
-          <h3>Buy the pattern on this trip</h3>
-          <p>When Azure Silk Cloak is useful to your tailor, the alert points to Jun’ha’s limited-stock pattern in Hammerfall.</p>
-        </figcaption>
-      </figure>
-      <figure>
-        <a class="wyh-shot" href="wyh-booty-bay.jpg" target="_blank" rel="noopener" aria-label="Open the Booty Bay fishing and recipe preview at full size in a new tab">
-          <img loading="lazy" decoding="async" src="wyh-booty-bay.jpg" width="1280" height="800" alt="The fishing view in Booty Bay shows a Raw Rockscale Cod and directions to its recipe vendor.">
-          <span aria-hidden="true">Full size ↗</span>
-        </a>
-        <figcaption><p class="wyh-location">Booty Bay · Fishing &amp; Cooking</p>
-          <h3>Find the recipe for the fish you just caught</h3>
-          <p>Land a Raw Rockscale Cod while waiting for the boat? The addon sends you to Kelsey Yance in the Old Port Authority, bottom deck, left as you enter.</p>
+        <figcaption><p class="wyh-location">Valley of Trials · Rested XP</p>
+          <h3>See which alt is rested</h3>
+          <p>Open <strong>Alts</strong> to compare the roster from whichever character you’re playing. Here Rosethorn Unholyman has 145% rested XP, followed by Rosethorn Droomoo at 98%.</p>
         </figcaption>
       </figure>
     </div>
@@ -112,10 +104,10 @@
     <h2 id="wyh-help-title">Getting started</h2>
     <div>
       <details><summary>How do I install or update it?</summary><p>Use the CurseForge app, or download the latest release from the While You're Here project on CurseForge.</p><ol><li>For a manual install, exit WoW Forever and extract the ZIP.</li><li>Place the <code>WhileYoureHere</code> folder inside <code>Interface/AddOns</code>. Open it to check that <code>WhileYoureHere.toc</code> is directly inside.</li><li>Enable <strong>While You're Here</strong> at character selection. Click the rose compass or type <code>/wyh</code>.</li></ol><p><strong>Upgrading from RosethornAdvisor?</strong> Before launching WoW, open <code>WTF/Account/&lt;account&gt;/SavedVariables</code>. Copy <code>RosethornAdvisor.lua</code> and name the copy <code>WhileYoureHere.lua</code> in that same folder. Keep the original as a backup. If the new filename already exists, back it up first. Move the old <code>RosethornAdvisor</code> addon folder out of <code>Interface/AddOns</code>.</p></details>
-      <details><summary>How do I scan crafting prices?</summary><p>Open the Auction House, then choose <strong>Guide → Professions</strong>. Select a craft or <strong>All professions</strong> and click <strong>Scan AH</strong>. Turn on <strong>Minimise costs</strong> to use the prices in Next steps and Materials Needed.</p></details>
+      <details><summary>How do I scan crafting prices?</summary><p>Open the Auction House, then open <strong>Professions</strong> in the Guide. Select a profession or <strong>All professions</strong> and click <strong>Scan AH</strong>. Enable <strong>Minimise costs</strong> to use available prices when comparing crafts. For a route you have already started, choose <strong>Recalculate</strong> to plan again from your current skill.</p></details>
       <details><summary>Where do I find fishing advice?</summary><p>Click <strong>rose compass → Guide → Fishing</strong>. Choose your goal before you cast. Log the water you actually fish to build comparisons from your own catches. Auctionator can supply prices if installed.</p></details>
       <details><summary>Can I skip a RestedXP chapter?</summary><p>Click the rose compass, then <strong>Guide → Now → Before you skip ahead</strong>. Select the zone you’re leaving to review covered pickups and prerequisites. This also works without RestedXP.</p></details>
-      <details><summary>How does it know about my alts?</summary><p>Log in once on each alt to start tracking rested XP. While they're offline, WYH estimates rested XP from their last saved value, how long they've been offline and whether they logged out in a rest area. Open an alt's professions and bank to refresh those records. Use <code>/wyh details</code> on your main to choose <strong>Set as main to 60</strong>. The website planner stores its checklists in this browser.</p></details>
+      <details><summary>How does it know about my alts?</summary><p>Log in once on each character. WYH records their rested XP and uses their logout location and time offline to estimate when they will reach their cap. Click <strong>Alts</strong> beside <strong>Guide</strong> or type <code>/wyh alts</code> to compare them.</p></details>
       <details><summary>Can I change or silence the alerts?</summary><p>Right-click the compass to choose tip categories or keep alerts quiet in combat. Under Appearance, adjust the launcher border, alert glow and window colours. Use <strong>A−</strong> and <strong>A+</strong> to change text size. Drag the bottom-right corner to resize the pop-up or Guide when unlocked. Each window remembers its own size and position.</p></details>
     </div>
   </section>
